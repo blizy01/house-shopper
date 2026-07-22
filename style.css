@@ -1,0 +1,94 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: linear-gradient(rgba(0, 0, 0, 0.507), rgba(0, 0, 0, 0.479)), url(./img/Best_Nature_Picture_of_the_day.jpg);
+    background-size: cover;
+    background-position: center;
+    
+    height: 100vh;
+}
+
+header{
+    /* border: 2px solid black;n */
+    height: 12vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 150px;
+    background-color: rgb(34, 32, 32);
+}
+
+h1 span{
+    color: orangered;
+}
+.logo a{
+    text-decoration: none;
+    color: white;
+}
+
+.logo{
+    color: white;
+}
+.links{
+    display: flex;
+    gap: 30px;
+
+}
+.links a{
+    color: white;
+    text-decoration: none;
+    font-size: larger;
+}
+.links a:hover{
+    color: orangered;
+    transition: .3s;
+}
+
+.heros-h2{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 130px;
+    color: orangered;
+    font-size: 20px;
+}
+.heros-h1{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 30px;
+}
+
+.heros-p{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding-top: 8px;
+}
+
+.register{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 30px;
+    
+}
+
+.register button{
+    padding: 18px 50px;
+    background-color: orangered;
+    color: white;
+    font-size: large;
+    border: none;
+    border-radius: 8px;
+}
+.register button:hover{
+    background-color: rgb(154, 48, 9);
+    transition: .3s;
+}
